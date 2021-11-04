@@ -1,1 +1,0 @@
-Antes de mais nada, vale ressaltar que para adicionar o menu de contexto "Abrir com Code" ao Windows Explorer, basta marcar esta opção no ato da instalação do programa (VS Code), mas caso não tenha feito isso durante o processo de instalação, e não estiver a fim de desinstalar/instalar novamente o programa, basta rodar um dos arquivos .reg
